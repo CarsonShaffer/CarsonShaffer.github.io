@@ -4,5 +4,5 @@ The site is hosted using GitHub pages and a custom domain (carsonshaffer.me).
 
 I plan on updating this site infrequently.
 
-Last updated: August 2026
+Last updated: December 2026
 
